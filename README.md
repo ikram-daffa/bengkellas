@@ -17,18 +17,18 @@
 
 ---
 
-## ⚡ Tentang WELDPRO
+## Tentang WELDPRO
 
 **WELDPRO** adalah website *company profile* dan katalog portofolio digital untuk layanan **Bengkel Las Listrik & Fabrikasi Besi Profesional**. Dirancang dengan estetika industrial modern bernuansa gelap (*dark zinc & welding orange*), website ini memudahkan calon pelanggan melihat hasil proyek fabrikasi sekaligus menghubungi bengkel dengan cepat.
 
 ### Layanan yang Ditampilkan
-- 🚪 Pembuatan pagar, kanopi, tralis, dan *railing* tangga rumah tangga.
-- 🏗️ Konstruksi struktur metal & rangka gudang.
-- ⚙️ Modifikasi besi *custom* & perbaikan (*repair*) mesin industri.
+- Pembuatan pagar, kanopi, tralis, dan *railing* tangga rumah tangga.
+- Konstruksi struktur metal & rangka gudang.
+- Modifikasi besi *custom* & perbaikan (*repair*) mesin industri.
 
 ---
 
-## 📄 Struktur Halaman & File
+## Struktur Halaman & File
 
 | File | Deskripsi |
 | :--- | :--- |
@@ -41,7 +41,7 @@
 
 ---
 
-## 🚀 Menjalankan Secara Lokal
+## Menjalankan Secara Lokal
 
 Karena berbasis web statis ringan tanpa *build step* rumit, proyek ini dapat langsung dijalankan di browser mana pun:
 
