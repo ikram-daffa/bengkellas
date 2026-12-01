@@ -56,5 +56,5 @@ npx serve .
 ---
 
 <div align="center">
-  <sub>Dikembangkan oleh <a href="https://github.com/clexonia"><b>Clexonia</b></a> • Live di <a href="https://bengkellas.vercel.app">bengkellas.vercel.app</a></sub>
+  <sub>Dikembangkan oleh <a href="https://github.com/ikram-daffa"><b>Ikram Daffa</b></a> • Live di <a href="https://bengkellas.vercel.app">bengkellas.vercel.app</a></sub>
 </div>
