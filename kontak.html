@@ -1,73 +1,221 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kontak - WELDPRO</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak &amp; Lokasi — Banar Jaya Las</title>
+    <meta name="description" content="Hubungi Banar Jaya Las via WhatsApp, email, atau kunjungi lokasi workshop kami. Buka Senin sampai Minggu pukul 08.00 - 20.00 WIB.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="bg-[#0b0c0e] text-[#f4f5f7]">
 
-  <!-- NAVBAR -->
-  <nav class="navbar py-5">
-    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
-      <div class="flex items-center gap-3">
-        <div class="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center text-2xl font-bold">⚡</div>
-        <h1 class="text-3xl font-bold tracking-tight">WELDPRO</h1>
-      </div>
-      
-      <div class="flex items-center gap-8 text-lg">
-        <a href="index.html" class="nav-link text-gray-300 hover:text-white">Beranda</a>
-        <a href="proyek.html" class="nav-link text-gray-300 hover:text-white">Proyek</a>
-        <a href="kontak.html" class="nav-link text-white font-medium">Kontak</a>
-      </div>
-    </div>
-  </nav>
+    <header class="site-nav fixed top-0 inset-x-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3">
+                    <img src="logo.png" alt="Logo Banar Jaya Las" class="h-12 w-auto object-contain">
+                    <div class="leading-none">
+                        <span class="font-display text-2xl font-extrabold tracking-tight text-[#f4f5f7] block">
+                            BANAR <span class="text-[#dc2626]">JAYA</span>
+                        </span>
+                        <span class="font-mono-spec text-[11px] tracking-[0.2em] text-[#a1a8b3] uppercase block mt-0.5">
+                            Bengkel Las
+                        </span>
+                    </div>
+                </a>
 
-  <section class="py-20">
-    <div class="max-w-5xl mx-auto px-6">
-      <div class="text-center mb-12">
-        <h2 class="text-4xl font-bold mb-3">Hubungi Kami</h2>
-        <p class="text-gray-400">Kami siap melayani kebutuhan las Anda</p>
-      </div>
+                <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-8 text-sm font-semibold tracking-wide uppercase">
+                    <a href="index.html" class="nav-link">Beranda</a>
+                    <a href="proyek.html" class="nav-link">Proyek</a>
+                    <a href="kontak.html" class="nav-link active" aria-current="page">Kontak</a>
+                </nav>
 
-      <div class="bg-zinc-900 rounded-3xl overflow-hidden mb-16">
-        <table class="w-full text-left">
-          <tr class="border-b border-zinc-700">
-            <td class="px-8 py-6 font-medium w-1/3">Alamat</td>
-            <td class="px-8 py-6 text-gray-300">Jl. Contoh No. 123, Kelurahan XYZ, Kecamatan ABC, Kota Anda</td>
-          </tr>
-          <tr class="border-b border-zinc-700">
-            <td class="px-8 py-6 font-medium">WhatsApp / Telepon</td>
-            <td class="px-8 py-6 text-gray-300">0857-1936-9954</td>
-          </tr>
-          <tr class="border-b border-zinc-700">
-            <td class="px-8 py-6 font-medium">Email</td>
-            <td class="px-8 py-6 text-gray-300">weldpro@gmail.com</td>
-          </tr>
-          <tr>
-            <td class="px-8 py-6 font-medium">Jam Operasional</td>
-            <td class="px-8 py-6 text-gray-300">Senin - Sabtu : 08.00 - 17.00 WIB<br>Minggu : Libur</td>
-          </tr>
-        </table>
-      </div>
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="https://wa.me/6285880192767" target="_blank" rel="noopener noreferrer" class="btn-primary px-5 py-2.5 rounded-lg text-sm font-semibold inline-flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        Konsultasi WA
+                    </a>
+                </div>
 
-      <div class="text-center">
-        <a href="https://wa.me/6285719369954" target="_blank" 
-           class="inline-flex items-center gap-5 bg-green-600 hover:bg-green-700 px-16 py-8 rounded-3xl text-3xl font-semibold transition">
-          <i class="fab fa-whatsapp text-5xl"></i>
-          <div>
-            <div class="text-lg opacity-80">Chat Langsung via WhatsApp</div>
-            <div>0857-1936-9954</div>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
+                <button id="hamburger" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden text-[#f4f5f7] p-2.5 rounded-lg border border-[#262a32] bg-[#14161a]">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
 
-  <script src="script.js"></script>
+        <div id="mobile-menu" class="hidden md:hidden bg-[#14161a] border-t border-[#262a32]">
+            <div class="px-4 py-4 flex flex-col gap-2 text-base font-semibold">
+                <a href="index.html" class="px-3 py-2.5 rounded-lg text-[#a1a8b3] hover:text-[#f4f5f7] hover:bg-[#1b1e24]">Beranda</a>
+                <a href="proyek.html" class="px-3 py-2.5 rounded-lg text-[#a1a8b3] hover:text-[#f4f5f7] hover:bg-[#1b1e24]">Proyek</a>
+                <a href="kontak.html" class="px-3 py-2.5 rounded-lg bg-[#dc2626]/15 text-[#f4f5f7] border border-[#dc2626]/40">Kontak</a>
+                <a href="https://wa.me/6285880192767" target="_blank" rel="noopener noreferrer" class="btn-whatsapp mt-2 px-4 py-3 rounded-lg text-center flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    Hubungi via WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="steel-grid-bg pt-28 pb-12 md:pt-36 md:pb-16 border-b border-[#262a32]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h1 class="font-display text-5xl sm:text-6xl font-extrabold uppercase text-[#f4f5f7] mb-3">
+                    Hubungi <span class="text-[#dc2626]">Banar Jaya Las</span>
+                </h1>
+                <p class="text-[#a1a8b3] text-lg max-w-2xl">
+                    Konsultasikan kebutuhan folding gate, kanopi, tralis, atau rangka atap baja Anda langsung dengan tim bengkel kami.
+                </p>
+            </div>
+        </section>
+
+        <section class="py-12 md:py-20 bg-[#0b0c0e]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+                    <!-- Contact Info Column -->
+                    <div class="lg:col-span-5 space-y-4">
+                        <div class="steel-panel rounded-2xl p-6 flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-lg bg-[#16a34a]/15 border border-[#16a34a]/40 text-[#22c55e] flex items-center justify-center shrink-0">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                            </div>
+                            <div>
+                                <h2 class="font-display text-xl font-bold uppercase text-[#f4f5f7]">WhatsApp Langsung</h2>
+                                <p class="text-sm text-[#a1a8b3] mt-0.5 tabular-nums">0858-8019-2767</p>
+                                <a href="https://wa.me/6285880192767" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-[#22c55e] hover:underline mt-2 inline-block">
+                                    Mulai Chat WhatsApp →
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="steel-panel rounded-2xl p-6 flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-lg bg-[#dc2626]/15 border border-[#dc2626]/40 text-[#dc2626] flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot text-lg"></i>
+                            </div>
+                            <div>
+                                <h2 class="font-display text-xl font-bold uppercase text-[#f4f5f7]">Lokasi Workshop</h2>
+                                <p class="text-sm text-[#a1a8b3] mt-0.5">Lihat titik lokasi bengkel kami secara akurat di Google Maps.</p>
+                                <a href="https://maps.app.goo.gl/gaudTAptD8Vr9wtw6?g_st=ac" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-[#f59e0b] hover:underline mt-2 inline-block">
+                                    Buka di Google Maps →
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="steel-panel rounded-2xl p-6 flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-lg bg-[#f59e0b]/15 border border-[#f59e0b]/40 text-[#f59e0b] flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-clock text-lg"></i>
+                            </div>
+                            <div>
+                                <h2 class="font-display text-xl font-bold uppercase text-[#f4f5f7]">Jam Operasional</h2>
+                                <p class="text-sm text-[#a1a8b3] mt-0.5 tabular-nums">Senin - Minggu: 08.00 - 20.00 WIB</p>
+                            </div>
+                        </div>
+
+                        <div class="steel-panel rounded-2xl p-6 flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-lg bg-[#dc2626]/15 border border-[#dc2626]/40 text-[#dc2626] flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-envelope text-lg"></i>
+                            </div>
+                            <div>
+                                <h2 class="font-display text-xl font-bold uppercase text-[#f4f5f7]">Email</h2>
+                                <a href="mailto:banarjayalas@hotmail.com" class="text-sm text-[#a1a8b3] hover:text-[#f4f5f7] mt-0.5 inline-block">
+                                    banarjayalas@hotmail.com
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Inquiry Form Column -->
+                    <div class="lg:col-span-7 steel-panel rounded-2xl p-6 sm:p-10">
+                        <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-[#f4f5f7] mb-2">
+                            Kirim Pesan via WhatsApp
+                        </h2>
+                        <p class="text-sm text-[#a1a8b3] mb-7">
+                            Isi form singkat di bawah ini—pesan Anda akan langsung terbuka di WhatsApp Banar Jaya Las.
+                        </p>
+
+                        <form id="contact-form" class="space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="nama" class="block text-xs font-semibold uppercase tracking-wider text-[#a1a8b3] mb-2">Nama Lengkap</label>
+                                    <input type="text" id="nama" required placeholder="Contoh: Budi Santoso" class="steel-input w-full rounded-xl px-4 py-3.5 text-sm">
+                                </div>
+                                <div>
+                                    <label for="whatsapp" class="block text-xs font-semibold uppercase tracking-wider text-[#a1a8b3] mb-2">No. WhatsApp</label>
+                                    <input type="tel" id="whatsapp" required placeholder="08xx-xxxx-xxxx" class="steel-input w-full rounded-xl px-4 py-3.5 text-sm tabular-nums">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="layanan" class="block text-xs font-semibold uppercase tracking-wider text-[#a1a8b3] mb-2">Jenis Kebutuhan</label>
+                                <select id="layanan" class="steel-input w-full rounded-xl px-4 py-3.5 text-sm">
+                                    <option value="Folding Gate">Folding Gate</option>
+                                    <option value="Kanopi Carport">Kanopi Carport</option>
+                                    <option value="Tralis Jendela / Pagar">Tralis Jendela / Pagar</option>
+                                    <option value="Rangka Atap Baja">Rangka Atap Baja</option>
+                                    <option value="Perbaikan / Custom Lainnya">Perbaikan / Custom Lainnya</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="pesan" class="block text-xs font-semibold uppercase tracking-wider text-[#a1a8b3] mb-2">Detail Kebutuhan / Ukuran</label>
+                                <textarea id="pesan" rows="4" required placeholder="Tuliskan perkiraan ukuran, lokasi pemasangan, atau model yang diinginkan..." class="steel-input w-full rounded-xl px-4 py-3.5 text-sm"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-whatsapp w-full py-4 px-6 rounded-xl font-semibold text-base flex items-center justify-center gap-2.5">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                Kirim Pesan via WhatsApp
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#08090b] border-t border-[#262a32] py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 items-start pb-8 border-b border-[#262a32]">
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 mb-3">
+                        <img src="logo.png" alt="Banar Jaya Las" class="h-11 w-auto">
+                        <span class="font-display text-2xl font-extrabold tracking-tight text-[#f4f5f7]">
+                            BANAR <span class="text-[#dc2626]">JAYA</span> LAS
+                        </span>
+                    </a>
+                    <p class="text-sm text-[#a1a8b3] max-w-xs">
+                        Bengkel las berpengalaman 15+ tahun untuk pembuatan folding gate, kanopi, tralis, dan rangka atap baja.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-display text-lg font-bold uppercase text-[#f4f5f7] mb-3">Halaman</h4>
+                    <ul class="space-y-2 text-sm text-[#a1a8b3]">
+                        <li><a href="index.html" class="hover:text-[#f4f5f7]">Beranda</a></li>
+                        <li><a href="proyek.html" class="hover:text-[#f4f5f7]">Portofolio Proyek</a></li>
+                        <li><a href="kontak.html" class="hover:text-[#f4f5f7]">Kontak &amp; Lokasi</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-display text-lg font-bold uppercase text-[#f4f5f7] mb-3">Informasi Workshop</h4>
+                    <ul class="space-y-2 text-sm text-[#a1a8b3]">
+                        <li class="tabular-nums"><i class="fa-solid fa-clock text-[#f59e0b] mr-2"></i>Senin - Minggu: 08.00 - 20.00 WIB</li>
+                        <li><i class="fa-solid fa-envelope text-[#dc2626] mr-2"></i><a href="mailto:banarjayalas@hotmail.com" class="hover:text-[#f4f5f7]">banarjayalas@hotmail.com</a></li>
+                        <li><i class="fa-solid fa-location-dot text-[#dc2626] mr-2"></i><a href="https://maps.app.goo.gl/gaudTAptD8Vr9wtw6?g_st=ac" target="_blank" rel="noopener noreferrer" class="text-[#f59e0b] hover:underline">Buka di Google Maps →</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#707784]">
+                <p>&copy; 2026 Banar Jaya Las. Semua hak dilindungi.</p>
+                <p class="tabular-nums">WhatsApp: 0858-8019-2767</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/6285880192767" target="_blank" rel="noopener noreferrer" aria-label="Hubungi Banar Jaya Las via WhatsApp" class="wa-float fixed bottom-5 right-5 sm:bottom-7 sm:right-7 w-14 h-14 rounded-full flex items-center justify-center text-2xl z-40">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
 </body>
 </html>

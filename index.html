@@ -1,80 +1,354 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WELDPRO - Bengkel Las Listrik Profesional</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banar Jaya Las — Bengkel Las & Fabrikasi Besi Profesional</title>
+    <meta name="description" content="Banar Jaya Las: spesialis folding gate, kanopi carport, tralis jendela, dan konstruksi rangka atap baja dengan pengalaman lebih dari 15 tahun.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="bg-[#0b0c0e] text-[#f4f5f7]">
 
-  <!-- NAVBAR -->
-  <nav class="navbar py-5">
-    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
-      <div class="flex items-center gap-3">
-        <div class="w-10 h-10 bg-orange-500 rounded-xl flex items-center justify-center text-2xl font-bold">⚡</div>
-        <h1 class="text-3xl font-bold tracking-tight">WELDPRO</h1>
-      </div>
-      
-      <div class="flex items-center gap-8 text-lg">
-        <a href="index.html" class="nav-link text-white font-medium">Beranda</a>
-        <a href="proyek.html" class="nav-link text-gray-300 hover:text-white">Proyek</a>
-        <a href="kontak.html" class="nav-link text-gray-300 hover:text-white">Kontak</a>
-      </div>
-    </div>
-  </nav>
+    <header class="site-nav fixed top-0 inset-x-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <img src="logo.png" alt="Logo Banar Jaya Las" class="h-12 w-auto object-contain">
+                    <div class="leading-none">
+                        <span class="font-display text-2xl font-extrabold tracking-tight text-[#f4f5f7] block">
+                            BANAR <span class="text-[#dc2626]">JAYA</span>
+                        </span>
+                        <span class="font-mono-spec text-[11px] tracking-[0.2em] text-[#a1a8b3] uppercase block mt-0.5">
+                            Bengkel Las
+                        </span>
+                    </div>
+                </a>
 
-  <!-- HERO -->
-  <section class="hero-bg flex items-center">
-    <div class="max-w-5xl mx-auto px-6 text-center">
-      <h2 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
-        Bengkel Las Listrik & Fabrikasi Profesional
-      </h2>
-      <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
-        Jasa las berkualitas tinggi, modifikasi besi, dan pembuatan struktur metal
-      </p>
-      <div class="flex gap-4 justify-center flex-wrap">
-        <a href="proyek.html" class="bg-orange-500 hover:bg-orange-600 px-8 py-4 rounded-2xl font-semibold text-lg transition">
-          Lihat Proyek Kami
-        </a>
-        <a href="kontak.html" class="border border-white hover:bg-white hover:text-black px-8 py-4 rounded-2xl font-semibold text-lg transition">
-          Hubungi Kami
-        </a>
-      </div>
-    </div>
-  </section>
+                <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-8 text-sm font-semibold tracking-wide uppercase">
+                    <a href="index.html" class="nav-link active" aria-current="page">Beranda</a>
+                    <a href="proyek.html" class="nav-link">Proyek</a>
+                    <a href="kontak.html" class="nav-link">Kontak</a>
+                </nav>
 
-  <!-- TENTANG PERUSAHAAN -->
-  <section class="py-20 bg-zinc-900">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="grid md:grid-cols-2 gap-12 items-center">
-        <div>
-          <h2 class="text-4xl font-bold mb-6">Tentang WELDPRO</h2>
-          <p class="text-gray-300 leading-relaxed mb-6">
-            WELDPRO adalah bengkel las listrik profesional yang telah berpengalaman lebih dari 10 tahun di bidang pengelasan, fabrikasi besi, dan modifikasi custom.
-          </p>
-          <p class="text-gray-300 leading-relaxed">
-            Kami melayani berbagai kebutuhan mulai dari las rumah tangga, pagar, kanopi, tralis, railing, struktur gudang, hingga repair mesin industri.
-          </p>
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="https://wa.me/6285880192767" target="_blank" rel="noopener noreferrer" class="btn-primary px-5 py-2.5 rounded-lg text-sm font-semibold inline-flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        Konsultasi WA
+                    </a>
+                </div>
+
+                <button id="hamburger" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden text-[#f4f5f7] p-2.5 rounded-lg border border-[#262a32] bg-[#14161a]">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
         </div>
-        
-        <div class="bg-zinc-800 p-8 rounded-3xl">
-          <h3 class="font-semibold mb-6 text-xl">Mengapa Memilih Kami?</h3>
-          <ul class="space-y-4 text-gray-300">
-            <li class="flex items-start gap-3"><i class="fas fa-check text-orange-500 mt-1"></i> Pengerjaan presisi dan rapi</li>
-            <li class="flex items-start gap-3"><i class="fas fa-check text-orange-500 mt-1"></i> Material berkualitas tinggi</li>
-            <li class="flex items-start gap-3"><i class="fas fa-check text-orange-500 mt-1"></i> Harga bersaing</li>
-            <li class="flex items-start gap-3"><i class="fas fa-check text-orange-500 mt-1"></i> Garansi pekerjaan</li>
-            <li class="flex items-start gap-3"><i class="fas fa-check text-orange-500 mt-1"></i> Tepat waktu</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <script src="script.js"></script>
+        <div id="mobile-menu" class="hidden md:hidden bg-[#14161a] border-t border-[#262a32]">
+            <div class="px-4 py-4 flex flex-col gap-2 text-base font-semibold">
+                <a href="index.html" class="px-3 py-2.5 rounded-lg bg-[#dc2626]/15 text-[#f4f5f7] border border-[#dc2626]/40">Beranda</a>
+                <a href="proyek.html" class="px-3 py-2.5 rounded-lg text-[#a1a8b3] hover:text-[#f4f5f7] hover:bg-[#1b1e24]">Proyek</a>
+                <a href="kontak.html" class="px-3 py-2.5 rounded-lg text-[#a1a8b3] hover:text-[#f4f5f7] hover:bg-[#1b1e24]">Kontak</a>
+                <a href="https://wa.me/6285880192767" target="_blank" rel="noopener noreferrer" class="btn-whatsapp mt-2 px-4 py-3 rounded-lg text-center flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    Hubungi via WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="steel-grid-bg pt-28 pb-16 md:pt-36 md:pb-24 border-b border-[#262a32]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                    <div class="lg:col-span-7">
+                        <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-extrabold uppercase leading-[0.95] text-[#f4f5f7] mb-5">
+                            Fabrikasi Las &amp; Konstruksi Besi <span class="text-[#dc2626]">Presisi</span>
+                        </h1>
+                        <p class="text-lg sm:text-xl text-[#a1a8b3] max-w-xl leading-relaxed mb-8">
+                            Spesialis pengerjaan <strong class="text-[#f4f5f7] font-semibold">folding gate, kanopi carport, tralis pengaman, dan rangka atap baja</strong>. Dikerjakan langsung oleh tenaga berpengalaman dengan hasil kokoh, rapi, dan tahan lama.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row gap-3.5 mb-10">
+                            <a href="https://wa.me/6285880192767" target="_blank" rel="noopener noreferrer" class="btn-primary px-7 py-4 rounded-xl font-semibold text-base inline-flex items-center justify-center gap-2.5">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                Konsultasi Gratis via WA
+                            </a>
+                            <a href="proyek.html" class="btn-secondary px-7 py-4 rounded-xl font-semibold text-base inline-flex items-center justify-center gap-2.5">
+                                Lihat Semua Proyek
+                                <i class="fa-solid fa-arrow-right text-sm text-[#f59e0b]"></i>
+                            </a>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-[#262a32]">
+                            <div class="steel-panel rounded-xl px-4 py-3.5">
+                                <div class="font-display text-3xl font-extrabold text-[#f59e0b] tabular-nums">15+ Tahun</div>
+                                <div class="text-xs text-[#a1a8b3] mt-0.5">Pengalaman Bengkel Las</div>
+                            </div>
+                            <div class="steel-panel rounded-xl px-4 py-3.5">
+                                <div class="font-display text-3xl font-extrabold text-[#f4f5f7] tabular-nums">08.00–20.00</div>
+                                <div class="text-xs text-[#a1a8b3] mt-0.5">Buka Senin s/d Minggu WIB</div>
+                            </div>
+                            <div class="steel-panel rounded-xl px-4 py-3.5">
+                                <div class="font-display text-3xl font-extrabold text-[#f4f5f7] tabular-nums">10+ Proyek</div>
+                                <div class="text-xs text-[#a1a8b3] mt-0.5">Dokumentasi Kerja Nyata</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Curated Real Work Collage -->
+                    <div class="lg:col-span-5">
+                        <div class="grid grid-cols-2 gap-3.5">
+                            <div class="col-span-2 relative rounded-2xl overflow-hidden border border-[#3a404d] bg-[#14161a] aspect-[16/10]">
+                                <img src="canopy.jpeg" alt="Hasil pengerjaan kanopi carport putih Banar Jaya Las" class="w-full h-full object-cover">
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-4">
+                                    <span class="text-xs font-semibold uppercase tracking-wider text-[#f59e0b]">Pekerjaan Kanopi</span>
+                                    <p class="font-display text-xl font-bold text-white">Kanopi Carport Minimalis</p>
+                                </div>
+                            </div>
+                            <div class="relative rounded-xl overflow-hidden border border-[#262a32] bg-[#14161a] aspect-[4/3]">
+                                <img src="kuning.jpeg" alt="Pintu folding gate warna gold" class="w-full h-full object-cover">
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent p-3">
+                                    <p class="font-display text-base font-bold text-white">Folding Gate Ruko</p>
+                                </div>
+                            </div>
+                            <div class="relative rounded-xl overflow-hidden border border-[#262a32] bg-[#14161a] aspect-[4/3]">
+                                <img src="hero.jpeg" alt="Workshop Banar Jaya Las" class="w-full h-full object-cover">
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent p-3">
+                                    <p class="font-display text-base font-bold text-white">Workshop Kami</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Layanan Spesialis -->
+        <section class="py-16 md:py-24 bg-[#0b0c0e] border-b border-[#262a32]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+                    <div>
+                        <h2 class="font-display text-4xl sm:text-5xl font-extrabold uppercase text-[#f4f5f7]">
+                            Layanan Fabrikasi Kami
+                        </h2>
+                        <p class="text-[#a1a8b3] mt-2 max-w-2xl">
+                            Menangani pembuatan baru, custom ukuran, hingga perbaikan konstruksi besi untuk rumah tinggal, ruko, dan bangunan usaha.
+                        </p>
+                    </div>
+                    <a href="kontak.html" class="text-sm font-semibold text-[#f59e0b] hover:text-[#fbbf24] inline-flex items-center gap-2 shrink-0">
+                        Tanya Estimasi Harga <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <div class="steel-panel rounded-2xl p-6 flex flex-col justify-between hover:border-[#3a404d] transition-colors">
+                        <div>
+                            <div class="w-11 h-11 rounded-lg bg-[#dc2626]/15 border border-[#dc2626]/40 text-[#dc2626] flex items-center justify-center mb-5">
+                                <i class="fa-solid fa-door-closed text-lg"></i>
+                            </div>
+                            <h3 class="font-display text-2xl font-bold text-[#f4f5f7] mb-2">Folding Gate &amp; Pintu Besi</h3>
+                            <p class="text-sm text-[#a1a8b3] leading-relaxed">
+                                Pintu lipat ruko dan garasi berbagai pilihan warna (hitam, gold, biru, merah, abu-abu, oranye) dengan rel kuat dan bukaan ringan.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="steel-panel rounded-2xl p-6 flex flex-col justify-between hover:border-[#3a404d] transition-colors">
+                        <div>
+                            <div class="w-11 h-11 rounded-lg bg-[#f59e0b]/15 border border-[#f59e0b]/40 text-[#f59e0b] flex items-center justify-center mb-5">
+                                <i class="fa-solid fa-car-side text-lg"></i>
+                            </div>
+                            <h3 class="font-display text-2xl font-bold text-[#f4f5f7] mb-2">Kanopi Carport &amp; Teras</h3>
+                            <p class="text-sm text-[#a1a8b3] leading-relaxed">
+                                Rangka besi hollow presisi dengan sambungan las penuh dan pengecatan anti karat untuk perlindungan kendaraan dan teras rumah.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="steel-panel rounded-2xl p-6 flex flex-col justify-between hover:border-[#3a404d] transition-colors">
+                        <div>
+                            <div class="w-11 h-11 rounded-lg bg-[#dc2626]/15 border border-[#dc2626]/40 text-[#dc2626] flex items-center justify-center mb-5">
+                                <i class="fa-solid fa-shield-halved text-lg"></i>
+                            </div>
+                            <h3 class="font-display text-2xl font-bold text-[#f4f5f7] mb-2">Tralis Jendela &amp; Pagar</h3>
+                            <p class="text-sm text-[#a1a8b3] leading-relaxed">
+                                Pengaman jendela dan pagar rumah custom mengikuti ukuran kusen serta selera desain minimalis maupun klasik.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="steel-panel rounded-2xl p-6 flex flex-col justify-between hover:border-[#3a404d] transition-colors">
+                        <div>
+                            <div class="w-11 h-11 rounded-lg bg-[#f59e0b]/15 border border-[#f59e0b]/40 text-[#f59e0b] flex items-center justify-center mb-5">
+                                <i class="fa-solid fa-warehouse text-lg"></i>
+                            </div>
+                            <h3 class="font-display text-2xl font-bold text-[#f4f5f7] mb-2">Rangka Atap Baja</h3>
+                            <p class="text-sm text-[#a1a8b3] leading-relaxed">
+                                Perakitan struktur kuda-kuda dan rangka atap baja bentang lebar untuk gudang, bengkel, maupun bangunan komersial.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyek Pilihan -->
+        <section id="proyek" class="py-16 md:py-24 bg-[#101216] border-b border-[#262a32]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                    <div>
+                        <h2 class="font-display text-4xl sm:text-5xl font-extrabold uppercase text-[#f4f5f7]">
+                            Dokumentasi Proyek Pilihan
+                        </h2>
+                        <p class="text-[#a1a8b3] mt-2">Klik salah satu foto hasil pekerjaan kami untuk melihat tampilan penuh dan konsultasi model.</p>
+                    </div>
+                    <a href="proyek.html" class="btn-secondary px-5 py-2.5 rounded-lg text-sm font-semibold inline-flex items-center gap-2 shrink-0 self-start md:self-auto">
+                        Lihat Semua 10 Proyek
+                        <i class="fa-solid fa-grid-2 text-xs"></i>
+                    </a>
+                </div>
+
+                <div id="featured-projects-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            </div>
+        </section>
+
+        <!-- Alur Pengerjaan & CTA -->
+        <section class="py-16 md:py-24 bg-[#0b0c0e]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="steel-panel rounded-2xl p-6 sm:p-10 lg:p-12">
+                    <div class="grid lg:grid-cols-12 gap-10 items-center">
+                        <div class="lg:col-span-7">
+                            <h2 class="font-display text-4xl sm:text-5xl font-extrabold uppercase text-[#f4f5f7] mb-6">
+                                Cara Pemesanan Mudah &amp; Jelas
+                            </h2>
+                            <div class="space-y-5">
+                                <div class="flex gap-4">
+                                    <div class="font-mono-spec w-9 h-9 rounded-lg bg-[#dc2626] text-white font-bold flex items-center justify-center shrink-0">1</div>
+                                    <div>
+                                        <h3 class="font-semibold text-[#f4f5f7]">Konsultasi Kebutuhan via WhatsApp</h3>
+                                        <p class="text-sm text-[#a1a8b3]">Kirim ukuran perkiraan atau contoh model yang diinginkan untuk estimasi awal.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4">
+                                    <div class="font-mono-spec w-9 h-9 rounded-lg bg-[#1b1e24] border border-[#3a404d] text-[#f59e0b] font-bold flex items-center justify-center shrink-0">2</div>
+                                    <div>
+                                        <h3 class="font-semibold text-[#f4f5f7]">Pengukuran &amp; Penentuan Material</h3>
+                                        <p class="text-sm text-[#a1a8b3]">Kesepakatan spesifikasi besi, ketebalan bahan, dan pilihan warna finishing.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4">
+                                    <div class="font-mono-spec w-9 h-9 rounded-lg bg-[#1b1e24] border border-[#3a404d] text-[#f59e0b] font-bold flex items-center justify-center shrink-0">3</div>
+                                    <div>
+                                        <h3 class="font-semibold text-[#f4f5f7]">Fabrikasi &amp; Pemasangan Rapi</h3>
+                                        <p class="text-sm text-[#a1a8b3]">Dikerjakan di workshop Banar Jaya Las dan dipasang langsung ke lokasi Anda.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-5 bg-[#0b0c0e] border border-[#262a32] rounded-xl p-6 sm:p-8">
+                            <h3 class="font-display text-3xl font-bold uppercase text-[#f4f5f7] mb-2">Siap Mulai Proyek Anda?</h3>
+                            <p class="text-sm text-[#a1a8b3] mb-6">
+                                Kami buka setiap hari <strong class="text-[#f4f5f7] tabular-nums">Senin – Minggu, 08.00 – 20.00 WIB</strong>. Hubungi langsung atau cek lokasi workshop kami.
+                            </p>
+                            <div class="space-y-3">
+                                <a href="https://wa.me/6285880192767" target="_blank" rel="noopener noreferrer" class="btn-whatsapp w-full py-3.5 px-5 rounded-xl font-semibold flex items-center justify-center gap-2.5">
+                                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                                    Chat WhatsApp (0858-8019-2767)
+                                </a>
+                                <a href="kontak.html" class="btn-secondary w-full py-3.5 px-5 rounded-xl font-semibold flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-location-dot text-[#dc2626]"></i>
+                                    Lihat Halaman Kontak &amp; Maps
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="project-modal" class="hidden fixed inset-0 modal-backdrop z-[100] items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-panel max-w-3xl w-full rounded-2xl overflow-hidden shadow-2xl relative">
+            <button type="button" onclick="closeModal()" aria-label="Tutup detail proyek" class="absolute top-3 right-3 z-20 w-10 h-10 rounded-full bg-[#0b0c0e]/85 border border-[#3a404d] text-[#f4f5f7] hover:text-white hover:border-[#dc2626] flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <div class="relative bg-[#0b0c0e]">
+                <img id="modal-image" src="canopy.jpeg" alt="Detail proyek Banar Jaya Las" class="w-full max-h-[62vh] object-contain mx-auto">
+                <button id="modal-prev" type="button" aria-label="Proyek sebelumnya" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#0b0c0e]/80 border border-[#3a404d] text-[#f4f5f7] hover:border-[#f59e0b] flex items-center justify-center">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button id="modal-next" type="button" aria-label="Proyek berikutnya" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#0b0c0e]/80 border border-[#3a404d] text-[#f4f5f7] hover:border-[#f59e0b] flex items-center justify-center">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <div class="p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-[#262a32]">
+                <div>
+                    <div class="flex items-center gap-3 mb-1.5">
+                        <span id="modal-category" class="text-xs font-semibold uppercase tracking-wider text-[#f59e0b]"></span>
+                        <span id="modal-counter" class="font-mono-spec text-xs text-[#707784]"></span>
+                    </div>
+                    <h3 id="modal-title" class="font-display text-3xl font-bold text-[#f4f5f7]"></h3>
+                    <p id="modal-desc" class="text-sm text-[#a1a8b3] mt-1"></p>
+                </div>
+                <a id="modal-wa-link" href="https://wa.me/6285880192767" target="_blank" rel="noopener noreferrer" class="btn-whatsapp px-5 py-3 rounded-xl font-semibold text-sm inline-flex items-center justify-center gap-2 shrink-0">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    Tanya Model Ini
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-[#08090b] border-t border-[#262a32] py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 items-start pb-8 border-b border-[#262a32]">
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 mb-3">
+                        <img src="logo.png" alt="Banar Jaya Las" class="h-11 w-auto">
+                        <span class="font-display text-2xl font-extrabold tracking-tight text-[#f4f5f7]">
+                            BANAR <span class="text-[#dc2626]">JAYA</span> LAS
+                        </span>
+                    </a>
+                    <p class="text-sm text-[#a1a8b3] max-w-xs">
+                        Bengkel las berpengalaman 15+ tahun untuk pembuatan folding gate, kanopi, tralis, dan rangka atap baja.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-display text-lg font-bold uppercase text-[#f4f5f7] mb-3">Halaman</h4>
+                    <ul class="space-y-2 text-sm text-[#a1a8b3]">
+                        <li><a href="index.html" class="hover:text-[#f4f5f7]">Beranda</a></li>
+                        <li><a href="proyek.html" class="hover:text-[#f4f5f7]">Portofolio Proyek</a></li>
+                        <li><a href="kontak.html" class="hover:text-[#f4f5f7]">Kontak &amp; Lokasi</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-display text-lg font-bold uppercase text-[#f4f5f7] mb-3">Informasi Workshop</h4>
+                    <ul class="space-y-2 text-sm text-[#a1a8b3]">
+                        <li class="tabular-nums"><i class="fa-solid fa-clock text-[#f59e0b] mr-2"></i>Senin - Minggu: 08.00 - 20.00 WIB</li>
+                        <li><i class="fa-solid fa-envelope text-[#dc2626] mr-2"></i><a href="mailto:banarjayalas@hotmail.com" class="hover:text-[#f4f5f7]">banarjayalas@hotmail.com</a></li>
+                        <li><i class="fa-solid fa-location-dot text-[#dc2626] mr-2"></i><a href="https://maps.app.goo.gl/gaudTAptD8Vr9wtw6?g_st=ac" target="_blank" rel="noopener noreferrer" class="text-[#f59e0b] hover:underline">Buka di Google Maps →</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#707784]">
+                <p>&copy; 2026 Banar Jaya Las. Semua hak dilindungi.</p>
+                <p class="tabular-nums">WhatsApp: 0858-8019-2767</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/6285880192767" target="_blank" rel="noopener noreferrer" aria-label="Hubungi Banar Jaya Las via WhatsApp" class="wa-float fixed bottom-5 right-5 sm:bottom-7 sm:right-7 w-14 h-14 rounded-full flex items-center justify-center text-2xl z-40">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
 </body>
 </html>
