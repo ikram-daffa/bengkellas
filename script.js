@@ -83,6 +83,37 @@ const PROJECTS = [
     }
 ];
 
+const SERVICES = [
+    {
+        id: 'folding-gate',
+        title: 'Folding Gate & Pintu Besi',
+        summary: 'Pintu lipat ruko dan garasi dengan pilihan warna lengkap (hitam, gold, biru, merah, abu-abu, oranye), rel kuat, dan bukaan ringan.',
+        img: 'kuning.jpeg',
+        caption: 'Contoh pengerjaan: Folding Gate Gold untuk fasad ruko'
+    },
+    {
+        id: 'kanopi',
+        title: 'Kanopi Carport & Teras',
+        summary: 'Rangka besi hollow presisi dengan sambungan las penuh dan pengecatan anti karat untuk perlindungan kendaraan dan area teras.',
+        img: 'canopy.jpeg',
+        caption: 'Contoh pengerjaan: Kanopi Carport Putih minimalis'
+    },
+    {
+        id: 'tralis',
+        title: 'Tralis Jendela & Pagar',
+        summary: 'Pengaman jendela dan pagar custom mengikuti ukuran kusen serta selera desain minimalis maupun klasik.',
+        img: 'hitam2.jpeg',
+        caption: 'Contoh pengerjaan: Pemasangan Tralis Jendela besi presisi'
+    },
+    {
+        id: 'konstruksi',
+        title: 'Rangka Atap Baja',
+        summary: 'Perakitan struktur kuda-kuda dan rangka atap baja bentang lebar untuk gudang, bengkel, maupun bangunan usaha.',
+        img: 'rangka.jpeg',
+        caption: 'Contoh pengerjaan: Struktur Rangka Atap Baja bentang lebar'
+    }
+];
+
 let activeProjectList = PROJECTS;
 let currentModalIndex = 0;
 
@@ -104,32 +135,68 @@ function initNavigation() {
     });
 }
 
+function initServiceShowcase() {
+    const rows = document.querySelectorAll('[data-service-id]');
+    const previewImg = document.getElementById('service-preview-img');
+    const previewCaption = document.getElementById('service-preview-caption');
+    if (!rows.length || !previewImg || !previewCaption) return;
+
+    const activateService = (id) => {
+        const service = SERVICES.find((s) => s.id === id);
+        if (!service) return;
+
+        rows.forEach((row) => {
+            const isMatch = row.getAttribute('data-service-id') === id;
+            row.classList.toggle('active', isMatch);
+            row.setAttribute('aria-pressed', String(isMatch));
+        });
+
+        if (previewImg.getAttribute('src') !== service.img) {
+            previewImg.style.opacity = '0.35';
+            previewImg.style.transform = 'scale(1.02)';
+            window.setTimeout(() => {
+                previewImg.src = service.img;
+                previewImg.alt = service.title;
+                previewCaption.textContent = service.caption;
+                previewImg.style.opacity = '1';
+                previewImg.style.transform = 'scale(1)';
+            }, 130);
+        }
+    };
+
+    rows.forEach((row) => {
+        row.addEventListener('click', () => activateService(row.getAttribute('data-service-id')));
+        row.addEventListener('mouseenter', () => activateService(row.getAttribute('data-service-id')));
+    });
+}
+
 function createProjectCard(project, index) {
     const card = document.createElement('article');
-    card.className = 'project-card group cursor-pointer flex flex-col';
+    card.className = 'project-card reveal-item group cursor-pointer flex flex-col';
+    card.style.transitionDelay = `${Math.min(index * 55, 280)}ms`;
     card.tabIndex = 0;
     card.setAttribute('role', 'button');
     card.setAttribute('aria-label', `Lihat detail ${project.title}`);
 
     card.innerHTML = `
-        <div class="relative aspect-[4/3] overflow-hidden bg-[#0b0c0e]">
+        <div class="relative aspect-[4/3] overflow-hidden bg-[#090a0c]">
             <img
                 src="${project.img}"
                 alt="${project.title}"
                 loading="lazy"
                 class="project-thumb w-full h-full object-cover"
             >
-            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded text-[11px] font-semibold uppercase tracking-wider bg-[#0b0c0e]/85 text-[#f59e0b] border border-[#3a404d]">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent"></div>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded text-xs font-semibold bg-[#090a0c]/85 text-[#f59e0b] border border-[#343a46]">
                 ${project.categoryLabel}
             </span>
-            <span class="absolute bottom-3 right-3 px-3 py-1.5 rounded text-xs font-semibold bg-[#dc2626] text-white opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity flex items-center gap-1.5">
+            <span class="project-detail-badge absolute bottom-3 right-3 px-3 py-1.5 rounded text-xs font-semibold bg-[#b91c1c] text-[#f4f5f7] inline-flex items-center gap-1.5">
                 <i class="fa-solid fa-magnifying-glass-plus text-[11px]"></i> Detail
             </span>
         </div>
         <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
-                <h3 class="font-display text-2xl font-bold tracking-tight text-[#f4f5f7] mb-1.5">${project.title}</h3>
+                <h3 class="font-display text-2xl font-bold text-[#f4f5f7] mb-1">${project.title}</h3>
                 <p class="text-sm text-[#a1a8b3] leading-relaxed">${project.desc}</p>
             </div>
         </div>
@@ -147,6 +214,40 @@ function createProjectCard(project, index) {
     return card;
 }
 
+function observeReveals() {
+    const items = document.querySelectorAll('.reveal-item');
+    if (!items.length) return;
+
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced || !('IntersectionObserver' in window)) {
+        items.forEach((el) => el.classList.add('reveal-visible'));
+        return;
+    }
+
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.remove('reveal-pending');
+                    entry.target.classList.add('reveal-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        },
+        { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+    );
+
+    items.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.95) {
+            el.classList.add('reveal-visible');
+        } else {
+            el.classList.add('reveal-pending');
+            observer.observe(el);
+        }
+    });
+}
+
 function renderProjectsGrid(containerId, list) {
     const container = document.getElementById(containerId);
     if (!container) return;
@@ -157,6 +258,8 @@ function renderProjectsGrid(containerId, list) {
     list.forEach((project, idx) => {
         container.appendChild(createProjectCard(project, idx));
     });
+
+    observeReveals();
 }
 
 function initProjectFilters() {
@@ -285,6 +388,7 @@ function initContactForm() {
 
 document.addEventListener('DOMContentLoaded', () => {
     initNavigation();
+    initServiceShowcase();
     initModalEvents();
     initContactForm();
 
@@ -296,4 +400,6 @@ document.addEventListener('DOMContentLoaded', () => {
         renderProjectsGrid('projects-grid', PROJECTS);
         initProjectFilters();
     }
+
+    observeReveals();
 });
